@@ -2,7 +2,7 @@ const PROJECTS = {
   p1: {
     title: "TalentWale",
     blurb: "Job and recruitment platform connecting candidates with employers.",
-    img: "assets/imgs/talentwale.svg",
+    img: "assets/imgs/proj-talentwale.jpg",
     tech: ["Laravel", "MySQL", "Razorpay", "MSG91", "Jalpi", "Yeti", "Queues", "Scheduler"],
     bullets: [
       "Built the REST APIs behind the platform",
@@ -16,7 +16,7 @@ const PROJECTS = {
   p2: {
     title: "Aashi Rainwear",
     blurb: "E-commerce store with order management, shipping and returns.",
-    img: "assets/imgs/aashi-rainwear.svg",
+    img: "assets/imgs/proj-aashi.jpg",
     tech: ["Laravel", "MySQL", "Razorpay", "Shiprocket"],
     bullets: [
       "Admin panel for products, orders and customers",
@@ -31,7 +31,7 @@ const PROJECTS = {
   p3: {
     title: "Armstrong",
     blurb: "Dynamic business platform with a custom, role-based admin panel.",
-    img: "assets/imgs/armstrong.svg",
+    img: "assets/imgs/proj-armstrong.jpg",
     tech: ["Laravel", "MySQL", "Google Sheets API"],
     bullets: [
       "Custom admin panel with role-based access control",
@@ -44,7 +44,7 @@ const PROJECTS = {
   p4: {
     title: "TerraPreta & Arc3D",
     blurb: "Two dynamic websites with admin-managed content and enquiry forms.",
-    img: "assets/imgs/terrapreta-arc3d.svg",
+    img: "assets/imgs/proj-terrapreta.jpg",
     tech: ["Laravel", "MySQL"],
     bullets: [
       "Admin-managed content for every page",
