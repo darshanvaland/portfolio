@@ -3,418 +3,521 @@
 
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Darshan Valand — Laravel / PHP Backend Developer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Darshan Valand — Laravel, PHP &amp; Python Backend Developer in Ahmedabad</title>
   <meta name="description"
-    content="Darshan Valand — Laravel / PHP backend developer in Ahmedabad, India, with 3.5+ years building REST APIs, payment and third-party integrations, and e-commerce systems." />
+    content="Backend developer with 3.5+ years in Laravel, PHP and Python (Django, Flask). I build REST APIs, Razorpay and Shiprocket integrations, and e-commerce systems. Based in Ahmedabad, India — available for freelance and full-time work." />
+  <meta name="author" content="Darshan Valand" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
   <link rel="canonical" href="https://darshanvaland.github.io/portfolio/" />
 
   <!-- Favicon -->
   <link rel="icon" href="assets/imgs/favicon.svg" type="image/svg+xml" />
 
   <!-- Open Graph / social preview -->
-  <meta property="og:type" content="website" />
+  <meta property="og:type" content="profile" />
+  <meta property="og:locale" content="en_IN" />
+  <meta property="og:site_name" content="Darshan Valand" />
   <meta property="og:url" content="https://darshanvaland.github.io/portfolio/" />
-  <meta property="og:title" content="Darshan Valand — Laravel / PHP Backend Developer" />
+  <meta property="og:title" content="Darshan Valand — Laravel, PHP &amp; Python Backend Developer" />
   <meta property="og:description"
-    content="REST APIs, payment and third-party integrations, and e-commerce systems, built with Laravel and PHP." />
+    content="3.5+ years building REST APIs, payment and third-party integrations, and e-commerce systems with Laravel, PHP and Python." />
   <meta property="og:image" content="https://darshanvaland.github.io/portfolio/assets/imgs/og-image.png" />
-  <meta property="og:image:alt" content="Darshan Valand, Laravel / PHP backend developer" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Darshan Valand, Laravel, PHP and Python backend developer" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Darshan Valand — Laravel / PHP Backend Developer" />
+  <meta name="twitter:title" content="Darshan Valand — Laravel, PHP &amp; Python Backend Developer" />
   <meta name="twitter:description"
-    content="REST APIs, payment and third-party integrations, and e-commerce systems, built with Laravel and PHP." />
+    content="3.5+ years building REST APIs, payment and third-party integrations, and e-commerce systems with Laravel, PHP and Python." />
   <meta name="twitter:image" content="https://darshanvaland.github.io/portfolio/assets/imgs/og-image.png" />
-  <meta name="theme-color" content="#0f1724" />
+  <meta name="theme-color" content="#0b1120" />
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="assets/css/style.css">
-  <!-- Google font + icons -->
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity=""
-    crossorigin="anonymous" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Structured data: helps Google show a richer result for your name. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Darshan Valand",
+    "url": "https://darshanvaland.github.io/portfolio/",
+    "image": "https://darshanvaland.github.io/portfolio/assets/imgs/avatar.jpg",
+    "jobTitle": "Backend Developer",
+    "description": "Backend developer with 3.5+ years of experience in Laravel, PHP and Python, building REST APIs, payment and third-party integrations, and e-commerce systems.",
+    "email": "mailto:darshanvaland143@gmail.com",
+    "telephone": "+91-8238270948",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Ahmedabad",
+      "addressRegion": "Gujarat",
+      "addressCountry": "IN"
+    },
+    "sameAs": [
+      "https://github.com/darshanvaland",
+      "https://www.linkedin.com/in/valand-darshan-672823259/"
+    ],
+    "knowsAbout": ["Laravel", "PHP", "Python", "Django", "Flask", "MySQL", "REST APIs", "Razorpay", "Shiprocket", "E-commerce"],
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "Merchant Engineering College, GTU" },
+      { "@type": "CollegeOrUniversity", "name": "Government Polytechnic Himmatnagar, GTU" }
+    ]
+  }
+  </script>
 </head>
 
 <body>
 
   <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="nav-scrim" id="navScrim" hidden></div>
 
   <div class="wrap">
-    <!-- header -->
+
+    <!-- ===================== HEADER ===================== -->
     <header class="top">
       <div class="brand">
-        <img src="assets/imgs/avatar.jpg" alt="Portrait of Darshan Valand" width="46" height="46"
+        <img src="assets/imgs/avatar.jpg" alt="Portrait of Darshan Valand" width="42" height="42"
           onerror="this.style.display='none'">
         <div>
-          <h1>Darshan Valand</h1>
-          <div style="font-size:13px; color:var(--muted)">Laravel / PHP Backend Developer</div>
+          <span class="brand-name">Darshan Valand</span>
+          <span class="brand-role">Laravel · PHP · Python</span>
         </div>
       </div>
 
-      <nav>
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="primaryNav"
+        aria-label="Open menu">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+
+      <nav class="nav" id="primaryNav" aria-label="Primary">
         <a href="#about">About</a>
-        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
         <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
         <a href="#contact">Contact</a>
-        <a class="btn btn-primary" id="resumeBtn" href="Resume.pdf" download="Darshan-Valand-Resume.pdf" style="margin-left:14px"> <i
-            class="fa-solid fa-download"></i> Resume</a>
-        <button id="themeToggle" class="btn btn-ghost" type="button" aria-pressed="false"
-          aria-label="Switch to light theme" style="margin-left:10px"><i class="fa-solid fa-moon"
-            aria-hidden="true"></i></button>
+        <a class="btn btn-primary" id="resumeBtn" href="Resume.pdf" download="Darshan-Valand-Resume.pdf">
+          <i class="fa-solid fa-download" aria-hidden="true"></i> Resume</a>
+        <button id="themeToggle" class="btn btn-ghost btn-icon" type="button" aria-pressed="false"
+          aria-label="Switch to light theme"><i class="fa-solid fa-moon" aria-hidden="true"></i></button>
       </nav>
     </header>
 
-    <!-- HERO -->
     <main id="main">
-    <section class="hero">
-      <div class="hero-card">
-        <p class="hero-kicker">Laravel / PHP Backend Developer &nbsp;·&nbsp; REST APIs &nbsp;·&nbsp; Payment &amp;
-          Third-Party Integrations &nbsp;·&nbsp; E-commerce Systems</p>
-        <h2>Hi — I'm <span style="color:var(--accent)">Darshan</span>, a Laravel / PHP Backend Developer</h2>
-        <p>I build REST APIs, payment and third-party integrations, and e-commerce systems with
-          <strong>Laravel</strong> and <strong>PHP</strong>. I work on backend architecture, database design, and the
-          integrations that connect a product to payments, shipping and messaging.</p>
 
-        <div class="cta">
-          <a class="btn btn-primary" href="#contact"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Hire Me</a>
-          <a class="btn btn-ghost" href="#projects"><i class="fa-solid fa-briefcase" aria-hidden="true"></i> See Projects</a>
-        </div>
-
-        <div class="hero-cards">
-          <div class="card">
-            <div class="icon"><i class="fa-solid fa-rocket" aria-hidden="true"></i></div>
-            <div class="card-content">
-              <div class="title">3.5+ years</div>
-              <div class="subtitle">building web apps</div>
-            </div>
-          </div>
-
-          <div class="card">
-            <div class="icon"><i class="fa-solid fa-code" aria-hidden="true"></i></div>
-            <div class="card-content">
-              <div class="title">Laravel &amp; PHP</div>
-              <div class="subtitle">REST APIs &amp; integrations</div>
-            </div>
-          </div>
-
-          <div class="card">
-            <div class="icon"><i class="fa-solid fa-people-roof" aria-hidden="true"></i></div>
-            <div class="card-content">
-              <div class="title">Available</div>
-              <div class="subtitle">Freelance & Full-time</div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ABOUT -->
-    <section id="about" class="block">
-      <div class="section-title">
-        <h3>About Me</h3>
-        <div class="accent-line"></div>
-      </div>
-
-      <div class="card">
-        <h4 style="margin-top:0">Who I am</h4>
-        <p style="color:var(--muted)">I am a backend developer with 3.5+ years of experience building Laravel and PHP
-          applications. My work is mostly REST APIs, payment and third-party integrations, and e-commerce systems —
-          carts, checkout, orders, stock and admin dashboards — backed by MySQL schema and query work.</p>
-
-        <ul class="info-list" style="margin-top:12px; padding-left:0">
-          <li><strong>Location:</strong> Ahmedabad, Gujarat, India</li>
-          <li><strong>Email:</strong> <a href="mailto:darshanvaland143@gmail.com"
-              style="color:var(--muted)">darshanvaland143@gmail.com</a></li>
-          <li><strong>Phone:</strong> <a href="tel:+918238270948" style="color:var(--muted)">+91 8238270948</a></li>
-          <li><strong>Portfolio:</strong> <a href="https://darshanvaland.github.io/portfolio/"
-              style="color:var(--muted)">darshanvaland.github.io</a></li>
-        </ul>
-      </div>
-
-      <div class="card skills">
-        <h4 style="margin-top:0">Skills</h4>
-        <div class="skills-grid">
-        <div class="skill-group">
-          <h5>Backend</h5>
-          <div class="tags">
-            <span class="tag">PHP</span>
-            <span class="tag">Laravel</span>
-            <span class="tag">Python</span>
-            <span class="tag">Django</span>
-            <span class="tag">Flask</span>
-          </div>
-        </div>
-        <div class="skill-group">
-          <h5>Database</h5>
-          <div class="tags">
-            <span class="tag">MySQL</span>
-            <span class="tag">Eloquent ORM</span>
-            <span class="tag">Query optimisation</span>
-            <span class="tag">Indexing</span>
-          </div>
-        </div>
-        <div class="skill-group">
-          <h5>APIs &amp; integrations</h5>
-          <div class="tags">
-            <span class="tag">REST APIs</span>
-            <span class="tag">Webhooks</span>
-            <span class="tag">Razorpay</span>
-            <span class="tag">Shiprocket</span>
-            <span class="tag">Google Sheets API</span>
-            <span class="tag">MSG91</span>
-            <span class="tag">Jalpi</span>
-            <span class="tag">Yeti</span>
-          </div>
-        </div>
-        <div class="skill-group">
-          <h5>Laravel</h5>
-          <div class="tags">
-            <span class="tag">Authentication</span>
-            <span class="tag">Authorization</span>
-            <span class="tag">RBAC</span>
-            <span class="tag">Middleware</span>
-            <span class="tag">Validation</span>
-            <span class="tag">Queues &amp; jobs</span>
-            <span class="tag">Events</span>
-            <span class="tag">Scheduler</span>
-          </div>
-        </div>
-        <div class="skill-group">
-          <h5>Tools</h5>
-          <div class="tags">
-            <span class="tag">Git</span>
-            <span class="tag">GitHub</span>
-            <span class="tag">Postman</span>
-            <span class="tag">Composer</span>
-          </div>
-        </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- EXPERIENCE -->
-    <section id="experience" class="block">
-      <div class="section-title">
-        <h3>Experience & Education</h3>
-        <div class="accent-line"></div>
-      </div>
-
-      <div class="exp-edu-grid">
-
-        <!-- Work Experience -->
-        <div class="card">
-          <h4 class="sub-title">Work Experience</h4>
-          <div class="timeline">
-            <div class="item">
-              <span class="dot"></span>
-              <strong>Software Developer</strong>
-              <div class="meta">Intelliworkz Business Solutions Pvt. Ltd. • July 2025 – Present</div>
-              <p>Build REST APIs and role-based access control (RBAC), integrate Razorpay payments with webhooks, send notifications through queues and the scheduler, and optimise MySQL queries.</p>
-            </div>
-            <div class="item">
-              <span class="dot"></span>
-              <strong>Software Developer</strong>
-              <div class="meta">Absolute Web • June 2024 – July 2025</div>
-              <p>Built the e-commerce backend: cart, wishlist, checkout, POS, stock, invoices and barcode printing, plus Shiprocket integration and the admin dashboard.</p>
-            </div>
-            <div class="item">
-              <span class="dot"></span>
-              <strong>Junior PHP Developer</strong>
-              <div class="meta">Cyblance Technologies Pvt. Ltd. • May 2023 – Dec 2023</div>
-              <p>Built Laravel and Python (Django, Flask) web apps, REST APIs, CRUD modules and email notifications.</p>
-            </div>
-            <div class="item">
-              <span class="dot"></span>
-              <strong>Python Developer Intern</strong>
-              <div class="meta">BrainyBeam Technologies Pvt. Ltd. • June 2022 – Jan 2023</div>
-            </div>
-            <div class="item">
-              <span class="dot"></span>
-              <strong>PHP Developer Intern</strong>
-              <div class="meta">Oneway Akshar Technology LLP • June 2021 – May 2022</div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Education -->
-        <div class="card">
-          <h4 class="sub-title">Education</h4>
-          <div class="edu-list">
-            <div class="edu-item">
-              <strong>B.Tech — Computer Engineering</strong>
-              <div class="meta">Merchant Engineering College, GTU • 2022 – 2025</div>
-            </div>
-            <div class="edu-item">
-              <strong>Diploma — Computer Engineering (SPI 8.01)</strong>
-              <div class="meta">Government Polytechnic Himmatnagar, GTU • 2019 – 2022</div>
-            </div>
-          </div>
-
-          <hr>
-
-          <div class="languages">
-            <h4 class="sub-title">Languages</h4>
-            <div class="lang-list">
-              <strong>English</strong> (working) <br><br>
-              <strong>Hindi</strong> (fluent) <br><br>
-              <strong>Gujarati</strong> (native)
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-
-    <!-- PROJECTS -->
-    <section id="projects" class="block">
-      <div class="section-title">
-        <h3>Featured Projects</h3>
-        <div class="accent-line"></div>
-      </div>
-
-      <div class="projects-grid">
-        <div class="project" data-id="p1" tabindex="0" role="button" aria-label="Open details for TalentWale">
-          <img src="assets/imgs/talentwale.svg" alt="TalentWale — screenshot pending" loading="lazy">
-          <div class="p-body">
-            <div class="p-title">TalentWale</div>
-            <div class="p-summary">Job &amp; recruitment platform</div>
-            <div class="p-tech">Laravel • MySQL • Razorpay • WhatsApp APIs</div>
-          </div>
-        </div>
-
-        <div class="project" data-id="p2" tabindex="0" role="button" aria-label="Open details for Aashi Rainwear">
-          <img src="assets/imgs/aashi-rainwear.svg" alt="Aashi Rainwear — screenshot pending" loading="lazy">
-          <div class="p-body">
-            <div class="p-title">Aashi Rainwear</div>
-            <div class="p-summary">E-commerce &amp; order management</div>
-            <div class="p-tech">Laravel • MySQL • Razorpay • Shiprocket</div>
-          </div>
-        </div>
-
-        <div class="project" data-id="p3" tabindex="0" role="button" aria-label="Open details for Armstrong">
-          <img src="assets/imgs/armstrong.svg" alt="Armstrong — screenshot pending" loading="lazy">
-          <div class="p-body">
-            <div class="p-title">Armstrong</div>
-            <div class="p-summary">Dynamic business platform</div>
-            <div class="p-tech">Laravel • MySQL • Google Sheets API</div>
-          </div>
-        </div>
-
-        <div class="project" data-id="p4" tabindex="0" role="button" aria-label="Open details for TerraPreta and Arc3D">
-          <img src="assets/imgs/terrapreta-arc3d.svg" alt="TerraPreta and Arc3D — screenshot pending" loading="lazy">
-          <div class="p-body">
-            <div class="p-title">TerraPreta &amp; Arc3D</div>
-            <div class="p-summary">Dynamic websites</div>
-            <div class="p-tech">Laravel • MySQL</div>
-          </div>
-        </div>
-
-        <div class="project" data-id="p5" tabindex="0" role="button" aria-label="Open details for Car Sales Portal">
-          <img src="assets/imgs/yourcarintocash.jpg" alt="Car sales portal home page" loading="lazy">
-          <div class="p-body">
-            <div class="p-title">Car Sales Portal</div>
-            <div class="p-summary">Car listings with an admin panel</div>
-            <div class="p-tech">Python • Flask • MySQL</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section id="contact" class="block">
-      <div class="section-title">
-        <h3>Contact</h3>
-        <div class="accent-line"></div>
-      </div>
-
-      <div class="contact-grid">
-        <div class="card contact">
-          <h4 style="margin-top:0">Let's talk</h4>
-          <p class="info">Interested in hiring or want to chat about a project? I'm available for freelance &amp;
-            full-time opportunities.</p>
-
-          <div style="margin-top:14px">
-            <div class="info"><i class="fa-solid fa-envelope" aria-hidden="true"></i>
-              <a href="mailto:darshanvaland143@gmail.com">darshanvaland143@gmail.com</a></div>
-            <div class="info" style="margin-top:8px"><i class="fa-solid fa-phone" aria-hidden="true"></i>
-              <a href="tel:+918238270948">+91 8238270948</a></div>
-            <div class="info" style="margin-top:8px"><i class="fa-solid fa-location-dot" aria-hidden="true"></i>
-              Ahmedabad, Gujarat, India</div>
-          </div>
-
-          <div class="contact-actions">
-            <a class="btn btn-primary" href="https://wa.me/918238270948" target="_blank" rel="noreferrer">
-              <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp</a>
-            <a class="btn btn-ghost" href="mailto:darshanvaland143@gmail.com">
-              <i class="fa-solid fa-envelope" aria-hidden="true"></i> Email me</a>
-          </div>
-
-          <!-- TODO(darshan): replace the href below with your real Fiverr profile URL. -->
-          <p class="info" style="margin-top:14px">
-            <i class="fa-solid fa-briefcase" aria-hidden="true"></i>
-            Hire me on <a href="https://www.fiverr.com/YOUR_FIVERR_USERNAME" target="_blank"
-              rel="noreferrer">Fiverr</a>
+      <!-- ===================== HERO ===================== -->
+      <section class="hero">
+        <div class="hero-card">
+          <p class="hero-kicker">
+            <span>Backend Developer</span>
+            <span>Laravel &amp; PHP</span>
+            <span>Python · Django · Flask</span>
+            <span>REST APIs</span>
+            <span>E-commerce</span>
           </p>
 
-          <div class="socials" style="margin-top:14px">
-            <a href="https://github.com/darshanvaland" target="_blank" rel="noreferrer" aria-label="GitHub"><i
-                class="fa-brands fa-github" aria-hidden="true"></i></a>
-            <a href="https://www.linkedin.com/in/valand-darshan-672823259/" target="_blank" rel="noreferrer"
-              aria-label="LinkedIn"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a>
-            <a href="https://www.fiverr.com/YOUR_FIVERR_USERNAME" target="_blank" rel="noreferrer"
-              aria-label="Fiverr"><i class="fa-solid fa-briefcase" aria-hidden="true"></i></a>
+          <h1>Hi — I'm <span class="name">Darshan Valand</span>, a backend developer.</h1>
+
+          <p class="hero-lead">I build <strong>REST APIs</strong>, payment and third-party integrations, and
+            <strong>e-commerce systems</strong>. Most of my work is <strong>Laravel</strong> and <strong>PHP</strong>,
+            and I also build services and automation in <strong>Python</strong> with Django and Flask.</p>
+
+          <div class="cta">
+            <a class="btn btn-primary" href="#contact"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Hire
+              me</a>
+            <a class="btn btn-ghost" href="#projects"><i class="fa-solid fa-briefcase" aria-hidden="true"></i> See
+              projects</a>
           </div>
+
+          <div class="hero-cards">
+            <div class="stat">
+              <div class="icon"><i class="fa-solid fa-rocket" aria-hidden="true"></i></div>
+              <div>
+                <div class="title">3.5+ years</div>
+                <div class="subtitle">building web applications</div>
+              </div>
+            </div>
+
+            <div class="stat">
+              <div class="icon"><i class="fa-solid fa-code" aria-hidden="true"></i></div>
+              <div>
+                <div class="title">Laravel · PHP · Python</div>
+                <div class="subtitle">APIs, integrations &amp; automation</div>
+              </div>
+            </div>
+
+            <div class="stat">
+              <div class="icon"><i class="fa-solid fa-handshake" aria-hidden="true"></i></div>
+              <div>
+                <div class="title">Available</div>
+                <div class="subtitle">freelance &amp; full-time</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== ABOUT ===================== -->
+      <section id="about" class="block">
+        <div class="section-title">
+          <h2>About Me</h2>
+          <div class="accent-line"></div>
+        </div>
+
+        <div class="about-grid">
+          <div class="card">
+            <h3>Who I am</h3>
+            <p>I'm a backend developer based in Ahmedabad with <strong>3.5+ years</strong> of experience. Most of my
+              day is spent in <strong>Laravel and PHP</strong> — REST APIs, payment flows, and the admin panels that
+              run behind an e-commerce or business platform. I also work in <strong>Python</strong>, with Django and
+              Flask, which is where I started out and still reach for automation and smaller services.</p>
+            <p>I like the parts of a product people don't see: the schema that keeps data honest, the webhook that
+              fires when a payment lands, the queued job that sends the message without making anyone wait.</p>
+
+            <ul class="note-list" style="margin-top:1.1rem">
+              <li><i class="fa-solid fa-cube" aria-hidden="true"></i>
+                <span><strong>What I build.</strong> REST APIs and the backend behind e-commerce and business
+                  platforms — cart, wishlist, checkout, POS, stock, invoices, barcode printing and admin
+                  dashboards.</span></li>
+              <li><i class="fa-solid fa-plug" aria-hidden="true"></i>
+                <span><strong>Integrations are my day job.</strong> Razorpay payments with webhooks, Shiprocket
+                  shipping and returns, Google Sheets, and WhatsApp/SMS through MSG91, Jalpi and Yeti.</span></li>
+              <li><i class="fa-brands fa-python" aria-hidden="true"></i>
+                <span><strong>Python alongside PHP.</strong> Django and Flask, from my first internship at BrainyBeam
+                  through to client web apps at Cyblance.</span></li>
+              <li><i class="fa-solid fa-database" aria-hidden="true"></i>
+                <span><strong>The data layer.</strong> MySQL schema design, Eloquent ORM, query optimisation and
+                  indexing.</span></li>
+              <li><i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+                <span><strong>Laravel in depth.</strong> Authentication and RBAC, middleware, validation, queues and
+                  jobs, events and the scheduler.</span></li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Quick facts</h3>
+            <ul class="note-list">
+              <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i>
+                <span><strong>Now:</strong> Software Developer at Intelliworkz, since July 2025.</span></li>
+              <li><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+                <span><strong>Education:</strong> B.Tech in Computer Engineering, GTU (2025).</span></li>
+              <li><i class="fa-solid fa-language" aria-hidden="true"></i>
+                <span><strong>Languages:</strong> Gujarati (native), Hindi (fluent), English (working).</span></li>
+              <li><i class="fa-solid fa-clock" aria-hidden="true"></i>
+                <span><strong>Open to:</strong> freelance projects and full-time roles.</span></li>
+            </ul>
+
+            <ul class="info-list">
+              <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Ahmedabad, Gujarat, India</li>
+              <li><i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                <a href="mailto:darshanvaland143@gmail.com">darshanvaland143@gmail.com</a></li>
+              <li><i class="fa-solid fa-phone" aria-hidden="true"></i>
+                <a href="tel:+918238270948">+91 8238270948</a></li>
+              <li><i class="fa-brands fa-github" aria-hidden="true"></i>
+                <a href="https://github.com/darshanvaland" target="_blank" rel="noreferrer">github.com/darshanvaland</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== SKILLS ===================== -->
+      <section id="skills" class="block">
+        <div class="section-title">
+          <h2>Skills</h2>
+          <div class="accent-line"></div>
+          <p>What I actually use day to day, grouped by where it fits.</p>
         </div>
 
         <div class="card">
-          <h4 style="margin-top:0">Send a quick message</h4>
-          <!-- Posts to Web3Forms. Replace the access key below with the one emailed to you. -->
-          <form id="contactForm" novalidate>
-            <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
-            <input type="hidden" name="subject" value="New message from your portfolio">
-            <input type="hidden" name="from_name" value="Portfolio contact form">
-            <!-- Honeypot: bots fill this in, people never see it. -->
-            <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off">
-
-            <div class="form-row">
-              <div class="field">
-                <label for="cf-name">Your name</label>
-                <input id="cf-name" name="name" type="text" autocomplete="name" required>
-              </div>
-              <div class="field">
-                <label for="cf-email">Email</label>
-                <input id="cf-email" name="email" type="email" autocomplete="email" required>
+          <div class="skills-grid">
+            <div class="skill-group">
+              <h4>Backend</h4>
+              <div class="tags">
+                <span class="tag tag-strong">PHP</span>
+                <span class="tag tag-strong">Laravel</span>
+                <span class="tag tag-strong">Python</span>
+                <span class="tag">Django</span>
+                <span class="tag">Flask</span>
               </div>
             </div>
 
-            <div class="field">
-              <label for="cf-message">Project brief / message</label>
-              <textarea id="cf-message" name="message" rows="5" required></textarea>
+            <div class="skill-group">
+              <h4>Database</h4>
+              <div class="tags">
+                <span class="tag">MySQL</span>
+                <span class="tag">Eloquent ORM</span>
+                <span class="tag">Query optimisation</span>
+                <span class="tag">Indexing</span>
+              </div>
             </div>
 
-            <div class="form-actions">
-              <button type="submit" class="btn btn-primary" id="cf-submit">
-                <i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Send Message</button>
-              <a class="btn btn-ghost" href="Resume.pdf" download="Darshan-Valand-Resume.pdf">
-                <i class="fa-solid fa-download" aria-hidden="true"></i> Download CV</a>
+            <div class="skill-group">
+              <h4>APIs &amp; integrations</h4>
+              <div class="tags">
+                <span class="tag">REST APIs</span>
+                <span class="tag">Webhooks</span>
+                <span class="tag">Razorpay</span>
+                <span class="tag">Shiprocket</span>
+                <span class="tag">Google Sheets API</span>
+                <span class="tag">MSG91</span>
+                <span class="tag">Jalpi</span>
+                <span class="tag">Yeti</span>
+              </div>
             </div>
 
-            <p id="cf-status" class="form-status" role="status" aria-live="polite"></p>
-          </form>
+            <div class="skill-group">
+              <h4>Laravel</h4>
+              <div class="tags">
+                <span class="tag">Authentication</span>
+                <span class="tag">Authorization</span>
+                <span class="tag">RBAC</span>
+                <span class="tag">Middleware</span>
+                <span class="tag">Validation</span>
+                <span class="tag">Queues &amp; jobs</span>
+                <span class="tag">Events</span>
+                <span class="tag">Scheduler</span>
+              </div>
+            </div>
+
+            <div class="skill-group">
+              <h4>Tools</h4>
+              <div class="tags">
+                <span class="tag">Git</span>
+                <span class="tag">GitHub</span>
+                <span class="tag">Postman</span>
+                <span class="tag">Composer</span>
+              </div>
+            </div>
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
+
+      <!-- ===================== EXPERIENCE ===================== -->
+      <section id="experience" class="block">
+        <div class="section-title">
+          <h2>Experience &amp; Education</h2>
+          <div class="accent-line"></div>
+        </div>
+
+        <div class="exp-edu-grid">
+          <div class="card">
+            <h3 class="sub-title">Work Experience</h3>
+            <div class="timeline">
+              <div class="item">
+                <span class="dot"></span>
+                <strong>Software Developer</strong>
+                <div class="meta">Intelliworkz Business Solutions Pvt. Ltd. • July 2025 – Present</div>
+                <p>Build REST APIs and role-based access control (RBAC), integrate Razorpay payments with webhooks,
+                  send notifications through queues and the scheduler, and optimise MySQL queries.</p>
+              </div>
+              <div class="item">
+                <span class="dot"></span>
+                <strong>Software Developer</strong>
+                <div class="meta">Absolute Web • June 2024 – July 2025</div>
+                <p>Built the e-commerce backend: cart, wishlist, checkout, POS, stock, invoices and barcode printing,
+                  plus Shiprocket integration and the admin dashboard.</p>
+              </div>
+              <div class="item">
+                <span class="dot"></span>
+                <strong>Junior PHP Developer</strong>
+                <div class="meta">Cyblance Technologies Pvt. Ltd. • May 2023 – Dec 2023</div>
+                <p>Built Laravel and Python (Django, Flask) web apps, REST APIs, CRUD modules and email
+                  notifications.</p>
+              </div>
+              <div class="item">
+                <span class="dot"></span>
+                <strong>Python Developer Intern</strong>
+                <div class="meta">BrainyBeam Technologies Pvt. Ltd. • June 2022 – Jan 2023</div>
+              </div>
+              <div class="item">
+                <span class="dot"></span>
+                <strong>PHP Developer Intern</strong>
+                <div class="meta">Oneway Akshar Technology LLP • June 2021 – May 2022</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3 class="sub-title">Education</h3>
+            <div class="edu-list">
+              <div class="edu-item">
+                <strong>B.Tech — Computer Engineering</strong>
+                <div class="meta">Merchant Engineering College, GTU • 2022 – 2025</div>
+              </div>
+              <div class="edu-item">
+                <strong>Diploma — Computer Engineering (SPI 8.01)</strong>
+                <div class="meta">Government Polytechnic Himmatnagar, GTU • 2019 – 2022</div>
+              </div>
+            </div>
+
+            <hr class="edu-divider">
+
+            <h3 class="sub-title">Languages</h3>
+            <div class="lang-list">
+              <div><strong>Gujarati</strong> — native</div>
+              <div><strong>Hindi</strong> — fluent</div>
+              <div><strong>English</strong> — working</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== PROJECTS ===================== -->
+      <section id="projects" class="block">
+        <div class="section-title">
+          <h2>Featured Projects</h2>
+          <div class="accent-line"></div>
+          <p>Select a project to see what I built and where it runs.</p>
+        </div>
+
+        <div class="projects-grid">
+          <div class="project" data-id="p1" tabindex="0" role="button" aria-label="Open details for TalentWale">
+            <img src="assets/imgs/talentwale.svg" alt="TalentWale — screenshot pending" loading="lazy">
+            <div class="p-body">
+              <div class="p-title">TalentWale</div>
+              <div class="p-summary">Job &amp; recruitment platform</div>
+              <div class="p-tech">Laravel • MySQL • Razorpay • WhatsApp APIs</div>
+            </div>
+          </div>
+
+          <div class="project" data-id="p2" tabindex="0" role="button" aria-label="Open details for Aashi Rainwear">
+            <img src="assets/imgs/aashi-rainwear.svg" alt="Aashi Rainwear — screenshot pending" loading="lazy">
+            <div class="p-body">
+              <div class="p-title">Aashi Rainwear</div>
+              <div class="p-summary">E-commerce &amp; order management</div>
+              <div class="p-tech">Laravel • MySQL • Razorpay • Shiprocket</div>
+            </div>
+          </div>
+
+          <div class="project" data-id="p3" tabindex="0" role="button" aria-label="Open details for Armstrong">
+            <img src="assets/imgs/armstrong.svg" alt="Armstrong — screenshot pending" loading="lazy">
+            <div class="p-body">
+              <div class="p-title">Armstrong</div>
+              <div class="p-summary">Dynamic business platform</div>
+              <div class="p-tech">Laravel • MySQL • Google Sheets API</div>
+            </div>
+          </div>
+
+          <div class="project" data-id="p4" tabindex="0" role="button"
+            aria-label="Open details for TerraPreta and Arc3D">
+            <img src="assets/imgs/terrapreta-arc3d.svg" alt="TerraPreta and Arc3D — screenshot pending" loading="lazy">
+            <div class="p-body">
+              <div class="p-title">TerraPreta &amp; Arc3D</div>
+              <div class="p-summary">Dynamic websites</div>
+              <div class="p-tech">Laravel • MySQL</div>
+            </div>
+          </div>
+
+          <div class="project" data-id="p5" tabindex="0" role="button" aria-label="Open details for Car Sales Portal">
+            <img src="assets/imgs/yourcarintocash.jpg" alt="Car sales portal home page" loading="lazy">
+            <div class="p-body">
+              <div class="p-title">Car Sales Portal</div>
+              <div class="p-summary">Car listings with an admin panel</div>
+              <div class="p-tech">Python • Flask • MySQL</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== CONTACT ===================== -->
+      <section id="contact" class="block">
+        <div class="section-title">
+          <h2>Contact</h2>
+          <div class="accent-line"></div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="card contact">
+            <h3>Let's talk</h3>
+            <p style="color:var(--muted)">Interested in hiring, or want to talk through a project? I'm available for
+              freelance and full-time work.</p>
+
+            <div style="margin-top:1rem">
+              <div class="info"><i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                <a href="mailto:darshanvaland143@gmail.com">darshanvaland143@gmail.com</a></div>
+              <div class="info"><i class="fa-solid fa-phone" aria-hidden="true"></i>
+                <a href="tel:+918238270948">+91 8238270948</a></div>
+              <div class="info"><i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                Ahmedabad, Gujarat, India</div>
+              <!-- TODO(darshan): replace with your real Fiverr profile URL. -->
+              <div class="info"><i class="fa-solid fa-briefcase" aria-hidden="true"></i>
+                <a href="https://www.fiverr.com/YOUR_FIVERR_USERNAME" target="_blank" rel="noreferrer">Hire me on
+                  Fiverr</a></div>
+            </div>
+
+            <div class="contact-actions">
+              <a class="btn btn-primary" href="https://wa.me/918238270948" target="_blank" rel="noreferrer">
+                <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp</a>
+              <a class="btn btn-ghost" href="mailto:darshanvaland143@gmail.com">
+                <i class="fa-solid fa-envelope" aria-hidden="true"></i> Email me</a>
+            </div>
+
+            <div class="socials">
+              <a href="https://github.com/darshanvaland" target="_blank" rel="noreferrer" aria-label="GitHub"><i
+                  class="fa-brands fa-github" aria-hidden="true"></i></a>
+              <a href="https://www.linkedin.com/in/valand-darshan-672823259/" target="_blank" rel="noreferrer"
+                aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+              <a href="https://www.fiverr.com/YOUR_FIVERR_USERNAME" target="_blank" rel="noreferrer"
+                aria-label="Fiverr"><i class="fa-solid fa-briefcase" aria-hidden="true"></i></a>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Send a quick message</h3>
+            <!-- Posts to Web3Forms. Replace the access key below with the one emailed to you. -->
+            <form id="contactForm" novalidate>
+              <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+              <input type="hidden" name="subject" value="New message from your portfolio">
+              <input type="hidden" name="from_name" value="Portfolio contact form">
+              <!-- Honeypot: bots fill this in, people never see it. -->
+              <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off">
+
+              <div class="form-row">
+                <div class="field">
+                  <label for="cf-name">Your name</label>
+                  <input id="cf-name" name="name" type="text" autocomplete="name" required>
+                </div>
+                <div class="field">
+                  <label for="cf-email">Email</label>
+                  <input id="cf-email" name="email" type="email" autocomplete="email" required>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="cf-message">Project brief / message</label>
+                <textarea id="cf-message" name="message" rows="5" required></textarea>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary" id="cf-submit">
+                  <i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Send message</button>
+                <a class="btn btn-ghost" href="Resume.pdf" download="Darshan-Valand-Resume.pdf">
+                  <i class="fa-solid fa-download" aria-hidden="true"></i> Download CV</a>
+              </div>
+
+              <p id="cf-status" class="form-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+
     </main>
 
     <footer>
-      &copy; <span id="year"></span> Darshan Valand • Built with ❤️
+      &copy; <span id="year"></span> Darshan Valand · Laravel, PHP &amp; Python backend developer, Ahmedabad.
     </footer>
   </div>
 
-  <!-- Modal template (will be cloned) -->
+  <!-- Modal template (cloned by assets/js/new.js) -->
   <template id="modalTpl">
     <div class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-      <div class="modal modalcss">
+      <div class="modal">
         <button class="m-close" type="button" aria-label="Close project details">
           <i class="fa-solid fa-xmark" aria-hidden="true"></i>
         </button>
@@ -422,7 +525,7 @@
           <div class="m-left"><img src="" alt=""></div>
           <div class="m-content">
             <h3 class="m-title" id="modalTitle"></h3>
-            <p class="m-blurb" style="color:var(--muted)"></p>
+            <p class="m-blurb"></p>
             <div class="m-tech tags"></div>
             <ul class="m-bullets"></ul>
             <p class="m-role"></p>

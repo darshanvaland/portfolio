@@ -83,6 +83,7 @@ const PROJECTS = {
         const el = document.querySelector(href);
         if(el){
           e.preventDefault();
+          closeNav();
           el.scrollIntoView({behavior:'smooth', block:'start'});
           // Move keyboard focus too, so Tab continues from the new section.
           el.setAttribute('tabindex', '-1');
@@ -92,6 +93,47 @@ const PROJECTS = {
     });
 
     // Projects click => modal
+    // ----------------------------------------------------------------
+    // Mobile navigation (the hamburger shown below 900px)
+    // ----------------------------------------------------------------
+    const navToggle = document.getElementById('navToggle');
+    const primaryNav = document.getElementById('primaryNav');
+    const navScrim = document.getElementById('navScrim');
+    const MOBILE_NAV = window.matchMedia('(max-width: 899.98px)');
+
+    function openNav() {
+      primaryNav.dataset.open = 'true';
+      navScrim.dataset.open = 'true';
+      navScrim.hidden = false;
+      navToggle.setAttribute('aria-expanded', 'true');
+      navToggle.setAttribute('aria-label', 'Close menu');
+      navToggle.innerHTML = '<i class="fa-solid fa-xmark" aria-hidden="true"></i>';
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeNav() {
+      if (primaryNav.dataset.open !== 'true') return;
+      delete primaryNav.dataset.open;
+      delete navScrim.dataset.open;
+      navScrim.hidden = true;
+      navToggle.setAttribute('aria-expanded', 'false');
+      navToggle.setAttribute('aria-label', 'Open menu');
+      navToggle.innerHTML = '<i class="fa-solid fa-bars" aria-hidden="true"></i>';
+      document.body.style.overflow = '';
+    }
+
+    navToggle.addEventListener('click', () => {
+      primaryNav.dataset.open === 'true' ? closeNav() : openNav();
+    });
+    navScrim.addEventListener('click', closeNav);
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeNav(); });
+
+    // Leaving mobile width must not strand the page in the "open" state.
+    MOBILE_NAV.addEventListener('change', e => { if (!e.matches) closeNav(); });
+
+    // ----------------------------------------------------------------
+    // Projects
+    // ----------------------------------------------------------------
     document.querySelectorAll('.project').forEach(p => {
       p.addEventListener('click', () => openProject(p.dataset.id));
       p.addEventListener('keydown', e => {
