@@ -37,6 +37,8 @@
       border-radius:var(--radius); padding:34px; box-shadow: 0 8px 30px rgba(2,6,23,0.6);
       border:1px solid rgba(255,255,255,0.03);
     }
+    .hero-kicker{ color:var(--accent); font-weight:700; font-size:13px; letter-spacing:0.6px;
+      text-transform:uppercase; margin:0 0 14px }
     .hero h2{font-size:40px; line-height:1.02; margin:0 0 10px}
     .hero p{color:var(--muted); margin:0 0 18px}
     .cta{display:flex; gap:12px; margin-top:12px}
