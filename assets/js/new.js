@@ -60,7 +60,7 @@ const PROJECTS = {
   p5: {
     title: "E-Commerce Website",
     blurb: "Online store with cart, checkout, admin panel and payments.",
-    img: "assets/imgs/elegancebymonica.png",
+    img: "assets/imgs/elegancebymonica.jpg",
     tech: ["Laravel", "MySQL"],
     bullets: [
       "Product catalog with filters",
@@ -73,7 +73,7 @@ const PROJECTS = {
   p6: {
     title: "Hotel Management System",
     blurb: "Booking management, billing and staff roles, built on a Laravel API.",
-    img: "assets/imgs/hotelmanagement.png",
+    img: "assets/imgs/hotelmanagement.jpg",
     tech: ["Laravel", "MySQL"],
     bullets: [
       "Booking management",
@@ -86,7 +86,7 @@ const PROJECTS = {
   p7: {
     title: "Car Sales Portal",
     blurb: "Portal for listing and selling cars, with an admin panel.",
-    img: "assets/imgs/yourcarintocash.png",
+    img: "assets/imgs/yourcarintocash.jpg",
     tech: ["Python", "Flask", "MySQL"],
     bullets: [
       "Car listings with filters",
