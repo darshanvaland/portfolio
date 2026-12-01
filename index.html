@@ -36,11 +36,14 @@
 
 <body>
 
+  <a class="skip-link" href="#main">Skip to main content</a>
+
   <div class="wrap">
     <!-- header -->
     <header class="top">
       <div class="brand">
-        <img src="assets/imgs/avatar.jpg" alt="Darshan" onerror="this.style.display='none'">
+        <img src="assets/imgs/avatar.jpg" alt="Portrait of Darshan Valand" width="46" height="46"
+          onerror="this.style.display='none'">
         <div>
           <h1>Darshan Valand</h1>
           <div style="font-size:13px; color:var(--muted)">Laravel / PHP Backend Developer</div>
@@ -54,12 +57,14 @@
         <a href="#contact">Contact</a>
         <a class="btn btn-primary" id="resumeBtn" href="Resume.pdf" download="Darshan-Valand-Resume.pdf" style="margin-left:14px"> <i
             class="fa-solid fa-download"></i> Resume</a>
-        <button id="themeToggle" class="btn btn-ghost" title="Toggle theme" style="margin-left:10px"><i
-            class="fa-solid fa-moon"></i></button>
+        <button id="themeToggle" class="btn btn-ghost" type="button" aria-pressed="false"
+          aria-label="Switch to light theme" style="margin-left:10px"><i class="fa-solid fa-moon"
+            aria-hidden="true"></i></button>
       </nav>
     </header>
 
     <!-- HERO -->
+    <main id="main">
     <section class="hero">
       <div class="hero-card">
         <p class="hero-kicker">Laravel / PHP Backend Developer &nbsp;·&nbsp; REST APIs &nbsp;·&nbsp; Payment &amp;
@@ -70,13 +75,13 @@
           integrations that connect a product to payments, shipping and messaging.</p>
 
         <div class="cta">
-          <a class="btn btn-primary" href="#contact"><i class="fa-solid fa-paper-plane"></i> Hire Me</a>
-          <a class="btn btn-ghost" href="#projects"><i class="fa-solid fa-briefcase"></i> See Projects</a>
+          <a class="btn btn-primary" href="#contact"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Hire Me</a>
+          <a class="btn btn-ghost" href="#projects"><i class="fa-solid fa-briefcase" aria-hidden="true"></i> See Projects</a>
         </div>
 
         <div class="hero-cards">
           <div class="card">
-            <div class="icon"><i class="fa-solid fa-rocket"></i></div>
+            <div class="icon"><i class="fa-solid fa-rocket" aria-hidden="true"></i></div>
             <div class="card-content">
               <div class="title">3.5+ years</div>
               <div class="subtitle">building web apps</div>
@@ -84,7 +89,7 @@
           </div>
 
           <div class="card">
-            <div class="icon"><i class="fa-solid fa-code"></i></div>
+            <div class="icon"><i class="fa-solid fa-code" aria-hidden="true"></i></div>
             <div class="card-content">
               <div class="title">Laravel &amp; PHP</div>
               <div class="subtitle">REST APIs &amp; integrations</div>
@@ -92,7 +97,7 @@
           </div>
 
           <div class="card">
-            <div class="icon"><i class="fa-solid fa-people-roof"></i></div>
+            <div class="icon"><i class="fa-solid fa-people-roof" aria-hidden="true"></i></div>
             <div class="card-content">
               <div class="title">Available</div>
               <div class="subtitle">Freelance & Full-time</div>
@@ -417,6 +422,7 @@
         </div>
       </div>
     </section>
+    </main>
 
     <footer>
       &copy; <span id="year"></span> Darshan Valand • Built with ❤️

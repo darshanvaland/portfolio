@@ -107,14 +107,26 @@ const PROJECTS = {
         const href = a.getAttribute('href');
         if(!href || href === '#') return;
         const el = document.querySelector(href);
-        if(el){ e.preventDefault(); el.scrollIntoView({behavior:'smooth', block:'start'}); }
+        if(el){
+          e.preventDefault();
+          el.scrollIntoView({behavior:'smooth', block:'start'});
+          // Move keyboard focus too, so Tab continues from the new section.
+          el.setAttribute('tabindex', '-1');
+          el.focus({preventScroll: true});
+        }
       })
     });
 
     // Projects click => modal
-    document.querySelectorAll('.project').forEach(p=>{
-      p.addEventListener('click', ()=> openProject(p.dataset.id));
-      p.addEventListener('keydown', (e)=> { if(e.key === 'Enter') openProject(p.dataset.id) });
+    document.querySelectorAll('.project').forEach(p => {
+      p.addEventListener('click', () => openProject(p.dataset.id));
+      p.addEventListener('keydown', e => {
+        // role="button" must respond to both Enter and Space.
+        if (e.key === 'Enter' || e.key === ' ' || e.key === 'Spacebar') {
+          e.preventDefault();
+          openProject(p.dataset.id);
+        }
+      });
     });
 
     function openProject(id){
@@ -179,7 +191,17 @@ const PROJECTS = {
         document.removeEventListener('keydown', onKey);
         if(opener) opener.focus();
       }
-      function onKey(e){ if(e.key === 'Escape') close(); }
+      function onKey(e){
+        if (e.key === 'Escape') { close(); return; }
+        if (e.key !== 'Tab') return;
+        // Trap Tab inside the dialog while it is open.
+        const focusable = backdrop.querySelectorAll('button, a[href]');
+        if (!focusable.length) return;
+        const first = focusable[0];
+        const last = focusable[focusable.length - 1];
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+      }
       const opener = document.activeElement;
 
       backdrop.addEventListener('click', ev => { if(ev.target === backdrop) close(); });
@@ -187,7 +209,7 @@ const PROJECTS = {
       document.addEventListener('keydown', onKey);
 
       document.body.appendChild(backdrop);
-      document.querySelector('.modal-backdrop .m-close').focus();
+      backdrop.querySelector('.m-close').focus();
     }
 
     // Contact form -> Web3Forms (https://web3forms.com). Replace the
@@ -245,12 +267,20 @@ const PROJECTS = {
     const root = document.documentElement;
     const saved = localStorage.getItem('site-theme');
     if(saved === 'light') root.classList.add('light');
-    themeBtn.addEventListener('click', ()=>{
-      root.classList.toggle('light');
+    function paintThemeBtn() {
       const isLight = root.classList.contains('light');
-      localStorage.setItem('site-theme', isLight ? 'light' : 'dark');
-      themeBtn.innerHTML = isLight ? '<i class=\"fa-solid fa-sun\"></i>' : '<i class=\"fa-solid fa-moon\"></i>';
+      themeBtn.innerHTML = isLight
+        ? '<i class="fa-solid fa-sun" aria-hidden="true"></i>'
+        : '<i class="fa-solid fa-moon" aria-hidden="true"></i>';
+      themeBtn.setAttribute('aria-pressed', String(isLight));
+      themeBtn.setAttribute('aria-label', isLight ? 'Switch to dark theme' : 'Switch to light theme');
+    }
+
+    themeBtn.addEventListener('click', () => {
+      root.classList.toggle('light');
+      localStorage.setItem('site-theme', root.classList.contains('light') ? 'light' : 'dark');
+      paintThemeBtn();
     });
-    // set correct icon on load
-    themeBtn.innerHTML = root.classList.contains('light') ? '<i class=\"fa-solid fa-sun\"></i>' : '<i class=\"fa-solid fa-moon\"></i>';
+
+    paintThemeBtn();
   
