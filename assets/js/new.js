@@ -1,32 +1,102 @@
 const PROJECTS = {
-      p1: {
-        title: "E-Commerce Website",
-        blurb: "Full-featured store with cart, checkout, admin panel, and integrated payment.",
-        img: "assets/imgs/elegancebymonica.png",
-        tech: ["Laravel","MySQL"],
-        bullets: ["Product catalog & filters","Admin dashboard & analytics","Order & payment workflow"],
-        live: "https://absolutewebservices.in/elegance/",
-      //  code: "https://github.com/darshanvaland/ecommerce"
-      },
-      p2: {
-        title: "Hotel Management System",
-        blurb: "Booking management, billing, and staff roles built with Laravel Api",
-        img: "assets/imgs/hotelmanagement.png",
-        tech: ["Laravel","React","MySql"],
-        bullets: ["Booking calendar","Automated nightly reports","PDF invoices"],
-        live: "https://absolutewebservices.in/hotelsystem/web/",
-        // code: "https://github.com/darshanvaland/hotel-management"
-      },
-      p3: {
-        title: "Car Sales Portal",
-        blurb: "Portal for listing & selling cars, with lead tracking and image optimization.",
-        img: "assets/imgs/yourcarintocash.png",
-        tech: ["Flask","python","MySql"],
-        bullets: ["Front-end Validation","Cars Listing With Filter","Admin panel"],
-        live: "https://yourcarintocash.com/",
-        // code: "https://github.com/darshanvaland/car-sales"
-      }
-    };
+  p1: {
+    title: "TalentWale",
+    blurb: "Job and recruitment platform connecting candidates with employers.",
+    img: "assets/imgs/talentwale.svg",
+    tech: ["Laravel", "MySQL", "Razorpay", "MSG91", "Jalpi", "Yeti", "Queues", "Scheduler"],
+    bullets: [
+      "Built the REST APIs behind the platform",
+      "Razorpay payment workflows with webhook handling",
+      "Automated WhatsApp messaging through MSG91, Jalpi and Yeti",
+      "Admin dashboard and scheduled cron jobs"
+    ],
+    role: "Full-stack developer",
+    live: "https://talentwale.com"
+  },
+  p2: {
+    title: "Aashi Rainwear",
+    blurb: "E-commerce store with order management, shipping and returns.",
+    img: "assets/imgs/aashi-rainwear.svg",
+    tech: ["Laravel", "MySQL", "Razorpay", "Shiprocket"],
+    bullets: [
+      "Admin panel for products, orders and customers",
+      "Razorpay payments with webhook handling",
+      "Shiprocket integration for shipment tracking",
+      "Returns workflow"
+    ],
+    role: "Full-stack developer",
+    live: "https://aashiretail.com",
+    code: "https://github.com/darshanvaland/aashi-app"
+  },
+  p3: {
+    title: "Armstrong",
+    blurb: "Dynamic business platform with a custom, role-based admin panel.",
+    img: "assets/imgs/armstrong.svg",
+    tech: ["Laravel", "MySQL", "Google Sheets API"],
+    bullets: [
+      "Custom admin panel with role-based access control",
+      "REST APIs for the front end",
+      "Enquiry workflow synced to Google Sheets"
+    ],
+    role: "Full-stack developer",
+    live: "https://armstrongex.com"
+  },
+  p4: {
+    title: "TerraPreta & Arc3D",
+    blurb: "Two dynamic websites with admin-managed content and enquiry forms.",
+    img: "assets/imgs/terrapreta-arc3d.svg",
+    tech: ["Laravel", "MySQL"],
+    bullets: [
+      "Admin-managed content for every page",
+      "Authentication for the admin area",
+      "Enquiry forms with stored submissions"
+    ],
+    role: "Full-stack developer",
+    live: [
+      { label: "TerraPreta", url: "https://terrapreta.cloud" },
+      { label: "Arc3D", url: "https://arc3d.ae" }
+    ]
+  },
+  p5: {
+    title: "E-Commerce Website",
+    blurb: "Online store with cart, checkout, admin panel and payments.",
+    img: "assets/imgs/elegancebymonica.png",
+    tech: ["Laravel", "MySQL"],
+    bullets: [
+      "Product catalog with filters",
+      "Admin dashboard",
+      "Order and payment workflow"
+    ],
+    role: "Backend developer",
+    live: "https://absolutewebservices.in/elegance/"
+  },
+  p6: {
+    title: "Hotel Management System",
+    blurb: "Booking management, billing and staff roles, built on a Laravel API.",
+    img: "assets/imgs/hotelmanagement.png",
+    tech: ["Laravel", "MySQL"],
+    bullets: [
+      "Booking management",
+      "Billing and invoices",
+      "Staff roles and permissions"
+    ],
+    role: "Backend developer",
+    live: "https://absolutewebservices.in/hotelsystem/web/"
+  },
+  p7: {
+    title: "Car Sales Portal",
+    blurb: "Portal for listing and selling cars, with an admin panel.",
+    img: "assets/imgs/yourcarintocash.png",
+    tech: ["Python", "Flask", "MySQL"],
+    bullets: [
+      "Car listings with filters",
+      "Front-end validation",
+      "Admin panel"
+    ],
+    role: "Developer",
+    live: "https://yourcarintocash.com/"
+  }
+};
 
     // Fill year
     document.getElementById('year').textContent = new Date().getFullYear();
@@ -52,36 +122,72 @@ const PROJECTS = {
       if(!data) return;
       const tpl = document.getElementById('modalTpl').content.cloneNode(true);
       const backdrop = tpl.querySelector('.modal-backdrop');
-      tpl.querySelector('img').src = data.img;
+
+      const img = tpl.querySelector('.m-left img');
+      img.src = data.img;
+      img.alt = data.title + ' screenshot';
+
       tpl.querySelector('.m-title').textContent = data.title;
       tpl.querySelector('.m-blurb').textContent = data.blurb;
+
       const techWrap = tpl.querySelector('.m-tech');
-      data.tech.forEach(t=> {
+      data.tech.forEach(t => {
         const el = document.createElement('span');
-        el.style.display='inline-block';
-        el.style.padding='6px 8px';
-        el.style.marginRight='6px';
-        el.style.borderRadius='999px';
-        el.style.background='rgba(57, 183, 32, 0.03)';
-        el.style.color='var(--muted)';
-        el.style.fontSize='13px';
+        el.className = 'tag';
         el.textContent = t;
         techWrap.appendChild(el);
       });
-      const bullets = tpl.querySelector('.m-bullets');
-      data.bullets.forEach(b=> { const li = document.createElement('li'); li.textContent = b; bullets.appendChild(li) });
-      const liveBtn = tpl.querySelector('.m-live'); liveBtn.href = data.live || '#';
-      // const codeBtn = tpl.querySelector('.m-code'); codeBtn.href = data.code || '#';
 
-      // close on backdrop click or ESC
-      backdrop.addEventListener('click', (ev)=>{
-        if(ev.target === backdrop) backdrop.remove();
+      const bullets = tpl.querySelector('.m-bullets');
+      data.bullets.forEach(b => {
+        const li = document.createElement('li');
+        li.textContent = b;
+        bullets.appendChild(li);
       });
-      document.addEventListener('keydown', function esc(e){
-        if(e.key === 'Escape') { backdrop.remove(); document.removeEventListener('keydown', esc); }
+
+      const roleEl = tpl.querySelector('.m-role');
+      if(data.role){ roleEl.innerHTML = '<strong>My role:</strong> ' + data.role; }
+      else { roleEl.remove(); }
+
+      // Live link(s): a single URL, or several labelled ones.
+      const links = tpl.querySelector('.m-links');
+      const live = Array.isArray(data.live)
+        ? data.live
+        : (data.live ? [{ label: 'Live', url: data.live }] : []);
+      live.forEach(l => {
+        const a = document.createElement('a');
+        a.className = 'btn btn-primary';
+        a.href = l.url;
+        a.target = '_blank';
+        a.rel = 'noreferrer';
+        a.innerHTML = '<i class="fa-solid fa-arrow-up-right-from-square"></i> ' + l.label;
+        links.appendChild(a);
       });
+      if(data.code){
+        const a = document.createElement('a');
+        a.className = 'btn btn-ghost';
+        a.href = data.code;
+        a.target = '_blank';
+        a.rel = 'noreferrer';
+        a.innerHTML = '<i class="fa-solid fa-code"></i> Code';
+        links.appendChild(a);
+      }
+
+      // close on backdrop click, close button, or ESC
+      function close(){
+        backdrop.remove();
+        document.removeEventListener('keydown', onKey);
+        if(opener) opener.focus();
+      }
+      function onKey(e){ if(e.key === 'Escape') close(); }
+      const opener = document.activeElement;
+
+      backdrop.addEventListener('click', ev => { if(ev.target === backdrop) close(); });
+      tpl.querySelector('.m-close').addEventListener('click', close);
+      document.addEventListener('keydown', onKey);
 
       document.body.appendChild(backdrop);
+      document.querySelector('.modal-backdrop .m-close').focus();
     }
 
     // Contact form => open mail client with data (no backend)
