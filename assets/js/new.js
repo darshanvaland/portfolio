@@ -190,15 +190,55 @@ const PROJECTS = {
       document.querySelector('.modal-backdrop .m-close').focus();
     }
 
-    // Contact form => open mail client with data (no backend)
-    document.getElementById('contactForm').addEventListener('submit', function(e){
+    // Contact form -> Web3Forms (https://web3forms.com). Replace the
+    // access_key hidden input in index.html with your own key.
+    const contactForm = document.getElementById('contactForm');
+    const cfStatus = document.getElementById('cf-status');
+    const cfSubmit = document.getElementById('cf-submit');
+
+    contactForm.addEventListener('submit', async function (e) {
       e.preventDefault();
-      const form = new FormData(this);
-      const name = form.get('name'); const email = form.get('email'); const msg = form.get('message');
-      const subject = encodeURIComponent(`Portfolio enquiry from ${name}`);
-      const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nMessage:\n${msg}`);
-      window.location.href = `mailto:darshanvaland143@gmail.com?subject=${subject}&body=${body}`;
+
+      if (!contactForm.checkValidity()) {
+        contactForm.reportValidity();
+        return;
+      }
+
+      const key = contactForm.elements.access_key.value;
+      if (!key || key === 'YOUR_WEB3FORMS_ACCESS_KEY') {
+        setStatus('The form is not connected yet. Please email darshanvaland143@gmail.com.', 'error');
+        return;
+      }
+
+      const original = cfSubmit.innerHTML;
+      cfSubmit.disabled = true;
+      cfSubmit.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Sending...';
+      setStatus('Sending your message...', '');
+
+      try {
+        const res = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          body: new FormData(contactForm)
+        });
+        const data = await res.json();
+        if (res.ok && data.success) {
+          contactForm.reset();
+          setStatus('Thanks — your message has been sent. I will reply by email.', 'ok');
+        } else {
+          setStatus('Sorry, that did not send. Please email darshanvaland143@gmail.com.', 'error');
+        }
+      } catch (err) {
+        setStatus('Network error. Please email darshanvaland143@gmail.com.', 'error');
+      } finally {
+        cfSubmit.disabled = false;
+        cfSubmit.innerHTML = original;
+      }
     });
+
+    function setStatus(message, kind) {
+      cfStatus.textContent = message;
+      cfStatus.className = 'form-status' + (kind ? ' ' + kind : '');
+    }
 
     // theme toggle (persist in localStorage)
     const themeBtn = document.getElementById('themeToggle');

@@ -31,7 +31,7 @@
         <a href="#projects">Projects</a>
         <a href="#experience">Experience</a>
         <a href="#contact">Contact</a>
-        <a class="btn btn-primary" id="resumeBtn" href="Resume.pdf" download style="margin-left:14px"> <i
+        <a class="btn btn-primary" id="resumeBtn" href="Resume.pdf" download="Darshan-Valand-Resume.pdf" style="margin-left:14px"> <i
             class="fa-solid fa-download"></i> Resume</a>
         <button id="themeToggle" class="btn btn-ghost" title="Toggle theme" style="margin-left:10px"><i
             class="fa-solid fa-moon"></i></button>
@@ -322,41 +322,76 @@
       <div class="contact-grid">
         <div class="card contact">
           <h4 style="margin-top:0">Let's talk</h4>
-          <p class="info">Interested in hiring or want to chat about a project? I'm available for freelance &
+          <p class="info">Interested in hiring or want to chat about a project? I'm available for freelance &amp;
             full-time opportunities.</p>
-          <div style="margin-top:12px">
-            <div class="info"><i class="fa-solid fa-envelope"></i> <a href="mailto:darshanvaland143@gmail.com"
-                style="color:var(--muted)">darshanvaland143@gmail.com</a></div>
-            <div class="info" style="margin-top:8px"><i class="fa-solid fa-phone"></i> <a href="tel:+918238270948"
-                style="color:var(--muted)">+91 8238270948</a></div>
 
-            <div style="margin-top:12px" class="socials">
-              <a href="https://github.com/darshanvaland" target="_blank" rel="noreferrer"><i
-                  class="fa-brands fa-github"></i></a>
-              <a href="https://www.linkedin.com/in/valand-darshan-672823259/" target="_blank" rel="noreferrer"><i
-                  class="fa-brands fa-linkedin"></i></a>
-              <a href="https://darshanvaland.github.io/portfolio/" target="_blank" rel="noreferrer"><i
-                  class="fa-solid fa-globe"></i></a>
-            </div>
+          <div style="margin-top:14px">
+            <div class="info"><i class="fa-solid fa-envelope" aria-hidden="true"></i>
+              <a href="mailto:darshanvaland143@gmail.com">darshanvaland143@gmail.com</a></div>
+            <div class="info" style="margin-top:8px"><i class="fa-solid fa-phone" aria-hidden="true"></i>
+              <a href="tel:+918238270948">+91 8238270948</a></div>
+            <div class="info" style="margin-top:8px"><i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+              Ahmedabad, Gujarat, India</div>
+          </div>
+
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="https://wa.me/918238270948" target="_blank" rel="noreferrer">
+              <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp</a>
+            <a class="btn btn-ghost" href="mailto:darshanvaland143@gmail.com">
+              <i class="fa-solid fa-envelope" aria-hidden="true"></i> Email me</a>
+          </div>
+
+          <!-- TODO(darshan): replace the href below with your real Fiverr profile URL. -->
+          <p class="info" style="margin-top:14px">
+            <i class="fa-solid fa-briefcase" aria-hidden="true"></i>
+            Hire me on <a href="https://www.fiverr.com/YOUR_FIVERR_USERNAME" target="_blank"
+              rel="noreferrer">Fiverr</a>
+          </p>
+
+          <div class="socials" style="margin-top:14px">
+            <a href="https://github.com/darshanvaland" target="_blank" rel="noreferrer" aria-label="GitHub"><i
+                class="fa-brands fa-github" aria-hidden="true"></i></a>
+            <a href="https://www.linkedin.com/in/valand-darshan-672823259/" target="_blank" rel="noreferrer"
+              aria-label="LinkedIn"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a>
+            <a href="https://www.fiverr.com/YOUR_FIVERR_USERNAME" target="_blank" rel="noreferrer"
+              aria-label="Fiverr"><i class="fa-solid fa-briefcase" aria-hidden="true"></i></a>
           </div>
         </div>
 
         <div class="card">
           <h4 style="margin-top:0">Send a quick message</h4>
-          <!-- Simple contact form that opens mail client -->
-          <form id="contactForm">
-            <div style="display:flex; gap:8px; margin-bottom:8px">
-              <input name="name" placeholder="Your name" required
-                style="flex:1; padding:10px; border-radius:8px; border:1px solid rgba(255,255,255,0.04); background:transparent; color:inherit">
-              <input name="email" placeholder="Email" required
-                style="flex:1; padding:10px; border-radius:8px; border:1px solid rgba(255,255,255,0.04); background:transparent; color:inherit">
+          <!-- Posts to Web3Forms. Replace the access key below with the one emailed to you. -->
+          <form id="contactForm" novalidate>
+            <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+            <input type="hidden" name="subject" value="New message from your portfolio">
+            <input type="hidden" name="from_name" value="Portfolio contact form">
+            <!-- Honeypot: bots fill this in, people never see it. -->
+            <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off">
+
+            <div class="form-row">
+              <div class="field">
+                <label for="cf-name">Your name</label>
+                <input id="cf-name" name="name" type="text" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="cf-email">Email</label>
+                <input id="cf-email" name="email" type="email" autocomplete="email" required>
+              </div>
             </div>
-            <textarea name="message" placeholder="Project brief / message" required
-              style="width:100%; padding:10px; min-height:110px; border-radius:8px; border:1px solid rgba(255,255,255,0.04); background:transparent; color:inherit"></textarea>
-            <div style="margin-top:10px; display:flex; gap:8px;">
-              <button type="submit" class="btn btn-primary">Send Message</button>
-              <a class="btn btn-ghost" href="Resume.pdf" download><i class="fa-solid fa-download"></i> Download CV</a>
+
+            <div class="field">
+              <label for="cf-message">Project brief / message</label>
+              <textarea id="cf-message" name="message" rows="5" required></textarea>
             </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary" id="cf-submit">
+                <i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Send Message</button>
+              <a class="btn btn-ghost" href="Resume.pdf" download="Darshan-Valand-Resume.pdf">
+                <i class="fa-solid fa-download" aria-hidden="true"></i> Download CV</a>
+            </div>
+
+            <p id="cf-status" class="form-status" role="status" aria-live="polite"></p>
           </form>
         </div>
       </div>

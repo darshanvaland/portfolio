@@ -734,3 +734,109 @@ header.top nav .btn {
     font-size: 14px; /* smaller input text for mobile */
   }
 }
+
+/* ================= Contact form ================= */
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.contact-grid .info a {
+  color: var(--muted);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+}
+.contact-grid .info a:hover,
+.contact-grid .info a:focus-visible {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+#contactForm .form-row {
+  display: flex;
+  gap: 12px;
+}
+
+#contactForm .field {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 12px;
+}
+
+#contactForm label {
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: var(--muted);
+}
+
+#contactForm input[type="text"],
+#contactForm input[type="email"],
+#contactForm textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: var(--glass-2);
+  color: inherit;
+  font: inherit;
+}
+
+#contactForm textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+#contactForm input:focus-visible,
+#contactForm textarea:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+  border-color: var(--accent);
+}
+
+html.light #contactForm input[type="text"],
+html.light #contactForm input[type="email"],
+html.light #contactForm textarea {
+  border-color: rgba(15, 23, 42, 0.15);
+  background: rgba(255, 255, 255, 0.7);
+}
+
+/* Honeypot: hidden from people, reachable by bots. */
+#contactForm .hp {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+#contactForm .form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+#contactForm button[disabled] {
+  opacity: 0.7;
+  cursor: progress;
+}
+
+.form-status {
+  margin: 12px 0 0;
+  font-size: 14px;
+  color: var(--muted);
+  min-height: 1.2em;
+}
+.form-status.ok { color: #22c55e; }
+.form-status.error { color: var(--accent); }
+
+@media (max-width: 560px) {
+  #contactForm .form-row {
+    flex-direction: column;
+    gap: 0;
+  }
+}
