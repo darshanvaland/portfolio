@@ -1,0 +1,18 @@
+# Text files: normalise to LF in the repository.
+* text=auto eol=lf
+
+# Binary files: never apply line-ending conversion.
+# Resume.pdf has no NUL bytes near its start, so Git's auto-detection
+# classified it as text and rewrote LF to CRLF on checkout, inflating it
+# from 8812 to 8951 bytes and breaking its xref offsets.
+*.pdf   -text
+*.jpg   -text
+*.jpeg  -text
+*.png   -text
+*.gif   -text
+*.ico   -text
+*.webp  -text
+*.woff  -text
+*.woff2 -text
+*.ttf   -text
+*.eot   -text
