@@ -3,12 +3,13 @@ const PROJECTS = {
     title: "TalentWale",
     blurb: "Job and recruitment platform connecting candidates with employers.",
     img: "assets/imgs/proj-talentwale.jpg",
-    tech: ["Laravel", "MySQL", "Razorpay", "MSG91", "Jalpi", "Yeti", "Queues", "Scheduler"],
+    tech: ["Laravel", "MySQL", "Razorpay", "MSG91", "Jalpi", "Yeti", "Queues", "Scheduler", "AI parsing"],
     bullets: [
-      "Built the REST APIs behind the platform",
-      "Razorpay payment workflows with webhook handling",
-      "Automated WhatsApp messaging through MSG91, Jalpi and Yeti",
-      "Admin dashboard and scheduled cron jobs"
+      "REST API endpoints for job posting, application management and recruiter workflows",
+      "Razorpay payment workflows with webhook-based confirmation and automatic status updates",
+      "Automated WhatsApp notifications, broadcasts and job alerts via MSG91, Jalpi and Yeti",
+      "Admin dashboard with analytics, user management and moderation",
+      "Cron jobs for scheduled daily email and SMS notifications"
     ],
     role: "Full-stack developer",
     live: "https://talentwale.com"
@@ -19,10 +20,10 @@ const PROJECTS = {
     img: "assets/imgs/proj-aashi.jpg",
     tech: ["Laravel", "MySQL", "Razorpay", "Shiprocket"],
     bullets: [
-      "Admin panel for products, orders and customers",
-      "Razorpay payments with webhook handling",
-      "Shiprocket integration for shipment tracking",
-      "Returns workflow"
+      "Admin panel for order management, inventory tracking and customer handling",
+      "Razorpay for secure payments with real-time webhook transaction updates",
+      "Shiprocket API for shipment tracking, cancellations, returns and refunds",
+      "MySQL schema with optimised queries"
     ],
     role: "Full-stack developer",
     live: "https://aashiretail.com",
@@ -32,11 +33,12 @@ const PROJECTS = {
     title: "Armstrong",
     blurb: "Dynamic business platform with a custom, role-based admin panel.",
     img: "assets/imgs/proj-armstrong.jpg",
-    tech: ["Laravel", "MySQL", "Google Sheets API"],
+    tech: ["Laravel", "MySQL", "REST APIs", "Google Sheets API", "Email automation"],
     bullets: [
-      "Custom admin panel with role-based access control",
-      "REST APIs for the front end",
-      "Enquiry workflow synced to Google Sheets"
+      "Custom admin panel with RBAC and dynamic content management modules",
+      "REST APIs for content management and customer enquiry workflows",
+      "Google Sheets API for real-time enquiry data synchronisation",
+      "Email notifications for customer enquiries and admin alerts"
     ],
     role: "Full-stack developer",
     live: "https://armstrongex.com"
@@ -45,11 +47,12 @@ const PROJECTS = {
     title: "TerraPreta & Arc3D",
     blurb: "Two dynamic websites with admin-managed content and enquiry forms.",
     img: "assets/imgs/proj-terrapreta.jpg",
-    tech: ["Laravel", "MySQL"],
+    tech: ["Laravel", "MySQL", "Authentication", "CMS"],
     bullets: [
-      "Admin-managed content for every page",
-      "Authentication for the admin area",
-      "Enquiry forms with stored submissions"
+      "Converted static frontend templates into dynamic, admin-managed content modules",
+      "Authentication and user management",
+      "Enquiry forms backed by MySQL with email notifications",
+      "Admin interfaces for full page-content management without code changes"
     ],
     role: "Full-stack developer",
     live: [
