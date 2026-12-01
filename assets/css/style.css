@@ -492,15 +492,6 @@ section.block { padding-block: var(--section-y); }
   transition: transform 0.5s cubic-bezier(0.2, 0, 0.2, 1);
 }
 .project:hover .p-shot img { transform: scale(1.05); }
-/* soften the join between screenshot and card body */
-.p-shot::after {
-  content: "";
-  position: absolute;
-  inset: auto 0 0 0;
-  height: 40%;
-  background: linear-gradient(to top, rgba(8, 13, 25, 0.5), transparent);
-  pointer-events: none;
-}
 .p-num {
   position: absolute;
   top: 0.8rem;
